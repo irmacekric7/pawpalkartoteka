@@ -14,7 +14,7 @@ import java.util.Arrays;
 import java.util.List;
 
 public class MongoServis {
-    private static final String CONNECTION_STRING = "mongodb+srv://irmacekric7_db_user:KF9FgfTY2FhSyPkm@irmacc.rfm2equ.mongodb.net";
+    private static final String CONNECTION_STRING = "mongodb://localhost:27017";
     private static final String NAZIV_BAZE = "pawpal";
     private static final String NAZIV_KOLEKCIJE = "psi";
 
