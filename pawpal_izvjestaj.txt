@@ -1,0 +1,9 @@
+PAWPAL KARTOTEKA - IZVJEŠTAJ
+Ukupno pasa: 4
+U skloništu: 4
+Udomljenih: 0
+----------------------------------------
+Rex | Dob: 3 | Pasmina: Mješanac | Status: U skloništu | Veličina: Srednji
+Luna | Dob: 2 | Pasmina: Labrador | Status: U skloništu | Veličina: Veliki
+Boris | Dob: 7 | Pasmina: Mješanac | Status: U skloništu | Veličina: Veliki
+Zara | Dob: 1 | Pasmina: Husky | Status: U skloništu | Veličina: Srednji
