@@ -1,7 +1,11 @@
-PAWPAL KARTOTEKA - IZVJEŠTAJ
 Ukupno pasa: 4
 U skloništu: 4
-Udomljenih: 0
+Udomljeni: 0
+Na liječenju: 0
+Po veličini:
+Mali: 0
+Srednji: 2
+Veliki: 2
 ----------------------------------------
 Rex | Dob: 3 | Pasmina: Mješanac | Status: U skloništu | Veličina: Srednji
 Luna | Dob: 2 | Pasmina: Labrador | Status: U skloništu | Veličina: Veliki
